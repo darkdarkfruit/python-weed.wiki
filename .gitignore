@@ -1,0 +1,12 @@
+# Created by .ignore support plugin (hsz.mobi)
+
+# customize, don't index temporary files by vim or emacs or ,,
+*.swp
+*~
+.*~
+.#*
+.\#*
+\.\#*
+\#*\#
+\#.*\#
+.idea
